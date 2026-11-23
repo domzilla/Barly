@@ -139,7 +139,7 @@
 				ru,
 				fr,
 				nl,
-				pt,
+				"pt-PT",
 			);
 			mainGroup = F2649BE62EE85633004F0C4E;
 			minimizedProjectReferenceProxies = 1;

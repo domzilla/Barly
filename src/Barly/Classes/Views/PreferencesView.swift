@@ -27,15 +27,19 @@ struct PreferencesView: View {
 
                 VStack(alignment: .leading, spacing: 12) {
                     Text(
-                        "Barly is now running. Reorder status bar icons by \u{2318}-dragging. Drag icons to the left of the separator  |  to hide them."
+                        "Barly is now running. Reorder status bar icons by \u{2318}-dragging. Drag icons to the left of the separator  |  to hide them.",
+                        comment: "Introduction text in the welcome window"
                     )
                     .font(.system(size: 13))
                     .fixedSize(horizontal: false, vertical: true)
 
-                    Text("Right-click (or \u{2303}-click) the arrow icon to show the Barly menu.")
-                        .font(.system(size: 13, weight: .bold))
-                        .foregroundStyle(.secondary)
-                        .fixedSize(horizontal: false, vertical: true)
+                    Text(
+                        "Right-click (or \u{2303}-click) the arrow icon to show the Barly menu.",
+                        comment: "Hint in the welcome window"
+                    )
+                    .font(.system(size: 13, weight: .bold))
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
                 }
             }
             .padding(.top, 20)
@@ -48,12 +52,15 @@ struct PreferencesView: View {
 
             // Auto-collapse duration
             HStack(spacing: 8) {
-                Picker(String(localized: "Auto-collapse after:"), selection: self.$autoCollapseDelay) {
-                    Text("5 seconds").tag(5)
-                    Text("10 seconds").tag(10)
-                    Text("15 seconds").tag(15)
-                    Text("30 seconds").tag(30)
-                    Text("1 minute").tag(60)
+                Picker(
+                    String(localized: "Auto-collapse after:", comment: "Label of the auto-collapse delay picker"),
+                    selection: self.$autoCollapseDelay
+                ) {
+                    Text("5 seconds", comment: "Auto-collapse delay option").tag(5)
+                    Text("10 seconds", comment: "Auto-collapse delay option").tag(10)
+                    Text("15 seconds", comment: "Auto-collapse delay option").tag(15)
+                    Text("30 seconds", comment: "Auto-collapse delay option").tag(30)
+                    Text("1 minute", comment: "Auto-collapse delay option").tag(60)
                 }
                 .pickerStyle(.menu)
                 .accessibilityIdentifier("PreferencesView.autoCollapseDelayPicker")
@@ -64,24 +71,42 @@ struct PreferencesView: View {
 
             // Checkboxes
             VStack(alignment: .leading, spacing: 8) {
-                Toggle("Enable auto-collapse", isOn: self.$isAutoCollapseEnabled)
-                    .font(.system(size: 13))
-                    .accessibilityIdentifier("PreferencesView.autoCollapseToggle")
+                Toggle(
+                    String(
+                        localized: "Enable auto-collapse",
+                        comment: "Checkbox that hides the status bar icons again after the chosen delay"
+                    ),
+                    isOn: self.$isAutoCollapseEnabled
+                )
+                .font(.system(size: 13))
+                .accessibilityIdentifier("PreferencesView.autoCollapseToggle")
 
-                Toggle("Fully expand status bar (shows Dock icon temporarily)", isOn: self.$isFullExpandEnabled)
-                    .font(.system(size: 13))
-                    .accessibilityIdentifier("PreferencesView.fullExpandToggle")
+                Toggle(
+                    String(
+                        localized: "Fully expand status bar (shows Dock icon temporarily)",
+                        comment: "Checkbox that hides the app menus while the status bar is expanded, so all status bar icons fit"
+                    ),
+                    isOn: self.$isFullExpandEnabled
+                )
+                .font(.system(size: 13))
+                .accessibilityIdentifier("PreferencesView.fullExpandToggle")
 
-                Toggle("Show this window when starting Barly", isOn: self.$showPreferencesOnLaunch)
-                    .font(.system(size: 13))
-                    .accessibilityIdentifier("PreferencesView.showPreferencesOnLaunchToggle")
+                Toggle(
+                    String(
+                        localized: "Show this window when starting Barly",
+                        comment: "Checkbox that shows the welcome window at launch"
+                    ),
+                    isOn: self.$showPreferencesOnLaunch
+                )
+                .font(.system(size: 13))
+                .accessibilityIdentifier("PreferencesView.showPreferencesOnLaunchToggle")
             }
 
             Spacer()
 
             // Footer buttons
             HStack {
-                Button(String(localized: "Quit")) {
+                Button(String(localized: "Quit", comment: "Menu item and button that quit the app")) {
                     NSApp.terminate(nil)
                 }
                 .controlSize(.large)
@@ -89,7 +114,7 @@ struct PreferencesView: View {
 
                 Spacer()
 
-                Button(String(localized: "Close")) {
+                Button(String(localized: "Close", comment: "Button that closes the welcome window")) {
                     NSApp.keyWindow?.close()
                 }
                 .buttonStyle(.borderedProminent)

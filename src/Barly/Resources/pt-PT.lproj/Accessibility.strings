@@ -1,10 +1,3 @@
-/*
-  Accessibility.strings
-  Barly
-
-  Portuguese (Portugal)
-*/
-
 /* Accessibility label for the arrow status bar item */
 "Barly" = "Barly";
 
@@ -15,7 +8,7 @@
 "Collapsed" = "Recolhido";
 
 /* Accessibility hint for the separator status bar item */
-"Drag status bar icons to the left of this separator to hide them." = "Arraste os ícones da barra de estado para a esquerda deste separador para os ocultar.";
+"Drag status bar icons to the left of this separator to hide them." = "Arrasta os ícones da barra de estado para a esquerda deste separador para os ocultar.";
 
 /* Accessibility value for the arrow status bar item when the status bar is expanded */
 "Expanded" = "Expandido";

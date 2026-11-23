@@ -44,7 +44,10 @@ class ActivationPolicyManager {
         appMenuItem.submenu = appMenu
 
         let quitItem = NSMenuItem(
-            title: String(localized: "Quit Barly"),
+            title: String(
+                localized: "Quit Barly",
+                comment: "Quit item in the app menu shown while the status bar is fully expanded"
+            ),
             action: #selector(NSApplication.terminate(_:)),
             keyEquivalent: "q"
         )

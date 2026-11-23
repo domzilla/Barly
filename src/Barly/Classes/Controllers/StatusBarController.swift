@@ -143,14 +143,21 @@ class StatusBarController: NSObject {
 
     private func showInvalidPositionAlert() {
         let alert = NSAlert()
-        alert.messageText = String(localized: "Separator in Wrong Position")
+        alert.messageText = String(
+            localized: "Separator in Wrong Position",
+            comment: "Title of the alert shown when the separator is to the right of the arrow icon"
+        )
         alert
             .informativeText =
             String(
-                localized: "The separator is on the wrong side. Please drag the separator (|) to the left of the arrow icon in your status bar for Barly to work correctly."
+                localized: "The separator is on the wrong side. Please drag the separator (|) to the left of the arrow icon in your status bar for Barly to work correctly.",
+                comment: "Message of the alert shown when the separator is to the right of the arrow icon"
             )
         alert.alertStyle = .warning
-        let okButton = alert.addButton(withTitle: String(localized: "OK"))
+        let okButton = alert.addButton(withTitle: String(
+            localized: "OK",
+            comment: "Button that dismisses the separator position alert"
+        ))
         okButton.setAccessibilityIdentifier("StatusBarController.okButton")
         alert.runModal()
     }

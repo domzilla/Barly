@@ -1,40 +1,74 @@
-/*
-  Localizable.strings
-  Barly
-
-  Japanese
-*/
-
-/* Menu Items */
-"Show Notch" = "ノッチを表示";
-"Hide Notch" = "ノッチを隠す";
-"Preferences..." = "環境設定…";
-"About Barly" = "Barlyについて";
-"Check for Updates..." = "アップデートを確認…";
-"Quit" = "終了";
-
-/* Window Titles */
-"Welcome to Barly" = "Barlyへようこそ";
-
-/* Alerts */
-"Separator in Wrong Position" = "セパレーターの位置が正しくありません";
-"The separator is on the wrong side. Please drag the separator (|) to the left of the arrow icon in your status bar for Barly to work correctly." = "セパレーターが間違った位置にあります。Barlyが正しく動作するように、セパレーター（|）をステータスバーの矢印アイコンの左側にドラッグしてください。";
-"OK" = "OK";
-
-/* Preferences View */
-"Barly is now running. Reorder status bar icons by ⌘-dragging. Drag icons to the left of the separator  |  to hide them." = "Barlyが実行中です。⌘キーを押しながらドラッグしてステータスバーのアイコンを並べ替えます。アイコンをセパレーター  |  の左側にドラッグすると非表示になります。";
-"Right-click (or ⌃-click) the arrow icon to show the Barly menu." = "矢印アイコンを右クリック（または⌃キーを押しながらクリック）するとBarlyメニューが表示されます。";
-"Auto-collapse after:" = "自動で折りたたむまでの時間：";
-"5 seconds" = "5秒";
-"10 seconds" = "10秒";
-"15 seconds" = "15秒";
-"30 seconds" = "30秒";
+/* Auto-collapse delay option */
 "1 minute" = "1分";
-"Enable auto-collapse" = "自動折りたたみを有効にする";
-"Fully expand status bar (shows Dock icon temporarily)" = "ステータスバーを完全に展開（Dockアイコンを一時的に表示）";
-"Show this window when starting Barly" = "Barly起動時にこのウィンドウを表示";
+
+/* Auto-collapse delay option */
+"10 seconds" = "10秒";
+
+/* Auto-collapse delay option */
+"15 seconds" = "15秒";
+
+/* Auto-collapse delay option */
+"30 seconds" = "30秒";
+
+/* Auto-collapse delay option */
+"5 seconds" = "5秒";
+
+/* Menu item that shows the About panel */
+"About Barly" = "Barlyについて";
+
+/* Label of the auto-collapse delay picker */
+"Auto-collapse after:" = "自動で折りたたむまでの時間：";
+
+/* Introduction text in the welcome window */
+"Barly is now running. Reorder status bar icons by ⌘-dragging. Drag icons to the left of the separator  |  to hide them." = "Barlyが実行中です。⌘キーを押しながらドラッグしてステータスバーのアイコンを並べ替えます。アイコンをセパレーター  |  の左側にドラッグすると非表示になります。";
+
+/* Menu item that checks for a new version of the app */
+"Check for Updates…" = "アップデートを確認…";
+
+/* Button that closes the welcome window */
 "Close" = "閉じる";
 
-/* Status Bar Mock */
+/* Checkbox that hides the status bar icons again after the chosen delay */
+"Enable auto-collapse" = "自動折りたたみを有効にする";
+
+/* Checkbox that hides the app menus while the status bar is expanded, so all status bar icons fit */
+"Fully expand status bar (shows Dock icon temporarily)" = "ステータスバーを完全に展開（Dockアイコンを一時的に表示）";
+
+/* Label in the status bar illustration for the icons left of the separator */
 "Hidden" = "非表示";
+
+/* Menu item that switches the built-in display to a resolution without the notch area */
+"Hide Notch" = "ノッチを隠す";
+
+/* Button that dismisses the separator position alert */
+"OK" = "OK";
+
+/* Menu item and button that quit the app */
+"Quit" = "終了";
+
+/* Quit item in the app menu shown while the status bar is fully expanded */
+"Quit Barly" = "Barlyを終了";
+
+/* Hint in the welcome window */
+"Right-click (or ⌃-click) the arrow icon to show the Barly menu." = "矢印アイコンを右クリック（または⌃キーを押しながらクリック）するとBarlyメニューが表示されます。";
+
+/* Title of the alert shown when the separator is to the right of the arrow icon */
+"Separator in Wrong Position" = "セパレーターの位置が正しくありません";
+
+/* Menu item that opens the settings window */
+"Settings…" = "設定…";
+
+/* Menu item that switches the built-in display back to its original resolution */
+"Show Notch" = "ノッチを表示";
+
+/* Checkbox that shows the welcome window at launch */
+"Show this window when starting Barly" = "Barly起動時にこのウィンドウを表示";
+
+/* Label in the status bar illustration for the icons right of the separator */
 "Shown" = "表示";
+
+/* Message of the alert shown when the separator is to the right of the arrow icon */
+"The separator is on the wrong side. Please drag the separator (|) to the left of the arrow icon in your status bar for Barly to work correctly." = "セパレーターが間違った位置にあります。Barlyが正しく動作するように、セパレーター（|）をステータスバーの矢印アイコンの左側にドラッグしてください。";
+
+/* Title of the welcome and settings window */
+"Welcome to Barly" = "Barlyへようこそ";

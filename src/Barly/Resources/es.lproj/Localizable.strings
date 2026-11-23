@@ -1,40 +1,74 @@
-/*
-  Localizable.strings
-  Barly
-
-  Spanish
-*/
-
-/* Menu Items */
-"Show Notch" = "Mostrar muesca";
-"Hide Notch" = "Ocultar muesca";
-"Preferences..." = "Preferencias…";
-"About Barly" = "Acerca de Barly";
-"Check for Updates..." = "Buscar actualizaciones…";
-"Quit" = "Salir";
-
-/* Window Titles */
-"Welcome to Barly" = "Bienvenido a Barly";
-
-/* Alerts */
-"Separator in Wrong Position" = "Separador en posición incorrecta";
-"The separator is on the wrong side. Please drag the separator (|) to the left of the arrow icon in your status bar for Barly to work correctly." = "El separador está en el lado incorrecto. Arrastra el separador (|) a la izquierda del icono de flecha en tu barra de estado para que Barly funcione correctamente.";
-"OK" = "Aceptar";
-
-/* Preferences View */
-"Barly is now running. Reorder status bar icons by ⌘-dragging. Drag icons to the left of the separator  |  to hide them." = "Barly está funcionando. Reordena los iconos de la barra de estado arrastrando con ⌘. Arrastra los iconos a la izquierda del separador  |  para ocultarlos.";
-"Right-click (or ⌃-click) the arrow icon to show the Barly menu." = "Haz clic derecho (o ⌃-clic) en el icono de flecha para mostrar el menú de Barly.";
-"Auto-collapse after:" = "Contraer automáticamente después de:";
-"5 seconds" = "5 segundos";
-"10 seconds" = "10 segundos";
-"15 seconds" = "15 segundos";
-"30 seconds" = "30 segundos";
+/* Auto-collapse delay option */
 "1 minute" = "1 minuto";
-"Enable auto-collapse" = "Activar contracción automática";
-"Fully expand status bar (shows Dock icon temporarily)" = "Expandir barra de estado completamente (muestra icono del Dock temporalmente)";
-"Show this window when starting Barly" = "Mostrar esta ventana al iniciar Barly";
+
+/* Auto-collapse delay option */
+"10 seconds" = "10 segundos";
+
+/* Auto-collapse delay option */
+"15 seconds" = "15 segundos";
+
+/* Auto-collapse delay option */
+"30 seconds" = "30 segundos";
+
+/* Auto-collapse delay option */
+"5 seconds" = "5 segundos";
+
+/* Menu item that shows the About panel */
+"About Barly" = "Acerca de Barly";
+
+/* Label of the auto-collapse delay picker */
+"Auto-collapse after:" = "Contraer automáticamente después de:";
+
+/* Introduction text in the welcome window */
+"Barly is now running. Reorder status bar icons by ⌘-dragging. Drag icons to the left of the separator  |  to hide them." = "Barly está funcionando. Reordena los iconos de la barra de estado arrastrando con ⌘. Arrastra los iconos a la izquierda del separador  |  para ocultarlos.";
+
+/* Menu item that checks for a new version of the app */
+"Check for Updates…" = "Buscar actualizaciones…";
+
+/* Button that closes the welcome window */
 "Close" = "Cerrar";
 
-/* Status Bar Mock */
+/* Checkbox that hides the status bar icons again after the chosen delay */
+"Enable auto-collapse" = "Activar contracción automática";
+
+/* Checkbox that hides the app menus while the status bar is expanded, so all status bar icons fit */
+"Fully expand status bar (shows Dock icon temporarily)" = "Expandir barra de estado completamente (muestra icono del Dock temporalmente)";
+
+/* Label in the status bar illustration for the icons left of the separator */
 "Hidden" = "Oculto";
+
+/* Menu item that switches the built-in display to a resolution without the notch area */
+"Hide Notch" = "Ocultar muesca";
+
+/* Button that dismisses the separator position alert */
+"OK" = "Aceptar";
+
+/* Menu item and button that quit the app */
+"Quit" = "Salir";
+
+/* Quit item in the app menu shown while the status bar is fully expanded */
+"Quit Barly" = "Salir de Barly";
+
+/* Hint in the welcome window */
+"Right-click (or ⌃-click) the arrow icon to show the Barly menu." = "Haz clic derecho (o ⌃-clic) en el icono de flecha para mostrar el menú de Barly.";
+
+/* Title of the alert shown when the separator is to the right of the arrow icon */
+"Separator in Wrong Position" = "Separador en posición incorrecta";
+
+/* Menu item that opens the settings window */
+"Settings…" = "Ajustes…";
+
+/* Menu item that switches the built-in display back to its original resolution */
+"Show Notch" = "Mostrar muesca";
+
+/* Checkbox that shows the welcome window at launch */
+"Show this window when starting Barly" = "Mostrar esta ventana al iniciar Barly";
+
+/* Label in the status bar illustration for the icons right of the separator */
 "Shown" = "Visible";
+
+/* Message of the alert shown when the separator is to the right of the arrow icon */
+"The separator is on the wrong side. Please drag the separator (|) to the left of the arrow icon in your status bar for Barly to work correctly." = "El separador está en el lado incorrecto. Arrastra el separador (|) a la izquierda del icono de flecha en tu barra de estado para que Barly funcione correctamente.";
+
+/* Title of the welcome and settings window */
+"Welcome to Barly" = "Bienvenido a Barly";

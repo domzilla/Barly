@@ -33,7 +33,15 @@ class MenuController: NSObject, NSMenuItemValidation {
         if DeviceInformation.hasNotch {
             let is16by10 = self.isCurrentResolution16by10()
             let notchItem = NSMenuItem(
-                title: is16by10 ? String(localized: "Show Notch") : String(localized: "Hide Notch"),
+                title: is16by10
+                    ? String(
+                        localized: "Show Notch",
+                        comment: "Menu item that switches the built-in display back to its original resolution"
+                    )
+                    : String(
+                        localized: "Hide Notch",
+                        comment: "Menu item that switches the built-in display to a resolution without the notch area"
+                    ),
                 action: #selector(self.toggleNotch(_:)),
                 keyEquivalent: ""
             )
@@ -44,7 +52,7 @@ class MenuController: NSObject, NSMenuItemValidation {
         }
 
         let prefsItem = NSMenuItem(
-            title: String(localized: "Preferences..."),
+            title: String(localized: "Settings…", comment: "Menu item that opens the settings window"),
             action: #selector(showPreferences(_:)),
             keyEquivalent: ","
         )
@@ -53,7 +61,7 @@ class MenuController: NSObject, NSMenuItemValidation {
         menu.addItem(prefsItem)
 
         let aboutItem = NSMenuItem(
-            title: String(localized: "About Barly"),
+            title: String(localized: "About Barly", comment: "Menu item that shows the About panel"),
             action: #selector(showAbout(_:)),
             keyEquivalent: ""
         )
@@ -62,7 +70,10 @@ class MenuController: NSObject, NSMenuItemValidation {
         menu.addItem(aboutItem)
 
         let updatesItem = NSMenuItem(
-            title: String(localized: "Check for Updates..."),
+            title: String(
+                localized: "Check for Updates…",
+                comment: "Menu item that checks for a new version of the app"
+            ),
             action: #selector(checkForUpdates(_:)),
             keyEquivalent: ""
         )
@@ -73,7 +84,7 @@ class MenuController: NSObject, NSMenuItemValidation {
         menu.addItem(NSMenuItem.separator())
 
         let quitItem = NSMenuItem(
-            title: String(localized: "Quit"),
+            title: String(localized: "Quit", comment: "Menu item and button that quit the app"),
             action: #selector(quit(_:)),
             keyEquivalent: "q"
         )
@@ -144,7 +155,7 @@ class MenuController: NSObject, NSMenuItemValidation {
             let hostingController = NSHostingController(rootView: contentView)
 
             let window = NSWindow(contentViewController: hostingController)
-            window.title = String(localized: "Welcome to Barly")
+            window.title = String(localized: "Welcome to Barly", comment: "Title of the welcome and settings window")
             window.styleMask = [.titled, .closable]
             window.setContentSize(NSSize(width: 640, height: 420))
             window.center()

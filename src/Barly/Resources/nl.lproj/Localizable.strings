@@ -1,40 +1,74 @@
-/*
-  Localizable.strings
-  Barly
-
-  Dutch
-*/
-
-/* Menu Items */
-"Show Notch" = "Toon notch";
-"Hide Notch" = "Verberg notch";
-"Preferences..." = "Voorkeuren…";
-"About Barly" = "Over Barly";
-"Check for Updates..." = "Controleer op updates…";
-"Quit" = "Stop";
-
-/* Window Titles */
-"Welcome to Barly" = "Welkom bij Barly";
-
-/* Alerts */
-"Separator in Wrong Position" = "Scheidingsteken op verkeerde positie";
-"The separator is on the wrong side. Please drag the separator (|) to the left of the arrow icon in your status bar for Barly to work correctly." = "Het scheidingsteken staat aan de verkeerde kant. Sleep het scheidingsteken (|) naar links van het pijlpictogram in je statusbalk zodat Barly correct werkt.";
-"OK" = "OK";
-
-/* Preferences View */
-"Barly is now running. Reorder status bar icons by ⌘-dragging. Drag icons to the left of the separator  |  to hide them." = "Barly is nu actief. Herorden statusbalkpictogrammen door te slepen met ⌘. Sleep pictogrammen naar links van het scheidingsteken  |  om ze te verbergen.";
-"Right-click (or ⌃-click) the arrow icon to show the Barly menu." = "Klik met de rechtermuisknop (of ⌃-klik) op het pijlpictogram om het Barly-menu te tonen.";
-"Auto-collapse after:" = "Automatisch inklappen na:";
-"5 seconds" = "5 seconden";
-"10 seconds" = "10 seconden";
-"15 seconds" = "15 seconden";
-"30 seconds" = "30 seconden";
+/* Auto-collapse delay option */
 "1 minute" = "1 minuut";
-"Enable auto-collapse" = "Automatisch inklappen inschakelen";
-"Fully expand status bar (shows Dock icon temporarily)" = "Statusbalk volledig uitvouwen (toont Dock-pictogram tijdelijk)";
-"Show this window when starting Barly" = "Dit venster tonen bij het starten van Barly";
+
+/* Auto-collapse delay option */
+"10 seconds" = "10 seconden";
+
+/* Auto-collapse delay option */
+"15 seconds" = "15 seconden";
+
+/* Auto-collapse delay option */
+"30 seconds" = "30 seconden";
+
+/* Auto-collapse delay option */
+"5 seconds" = "5 seconden";
+
+/* Menu item that shows the About panel */
+"About Barly" = "Over Barly";
+
+/* Label of the auto-collapse delay picker */
+"Auto-collapse after:" = "Automatisch inklappen na:";
+
+/* Introduction text in the welcome window */
+"Barly is now running. Reorder status bar icons by ⌘-dragging. Drag icons to the left of the separator  |  to hide them." = "Barly is nu actief. Herorden statusbalkpictogrammen door te slepen met ⌘. Sleep pictogrammen naar links van het scheidingsteken  |  om ze te verbergen.";
+
+/* Menu item that checks for a new version of the app */
+"Check for Updates…" = "Controleer op updates…";
+
+/* Button that closes the welcome window */
 "Close" = "Sluit";
 
-/* Status Bar Mock */
+/* Checkbox that hides the status bar icons again after the chosen delay */
+"Enable auto-collapse" = "Automatisch inklappen inschakelen";
+
+/* Checkbox that hides the app menus while the status bar is expanded, so all status bar icons fit */
+"Fully expand status bar (shows Dock icon temporarily)" = "Statusbalk volledig uitvouwen (toont Dock-pictogram tijdelijk)";
+
+/* Label in the status bar illustration for the icons left of the separator */
 "Hidden" = "Verborgen";
+
+/* Menu item that switches the built-in display to a resolution without the notch area */
+"Hide Notch" = "Verberg notch";
+
+/* Button that dismisses the separator position alert */
+"OK" = "OK";
+
+/* Menu item and button that quit the app */
+"Quit" = "Stop";
+
+/* Quit item in the app menu shown while the status bar is fully expanded */
+"Quit Barly" = "Stop Barly";
+
+/* Hint in the welcome window */
+"Right-click (or ⌃-click) the arrow icon to show the Barly menu." = "Klik met de rechtermuisknop (of ⌃-klik) op het pijlpictogram om het Barly-menu te tonen.";
+
+/* Title of the alert shown when the separator is to the right of the arrow icon */
+"Separator in Wrong Position" = "Scheidingsteken op verkeerde positie";
+
+/* Menu item that opens the settings window */
+"Settings…" = "Instellingen…";
+
+/* Menu item that switches the built-in display back to its original resolution */
+"Show Notch" = "Toon notch";
+
+/* Checkbox that shows the welcome window at launch */
+"Show this window when starting Barly" = "Dit venster tonen bij het starten van Barly";
+
+/* Label in the status bar illustration for the icons right of the separator */
 "Shown" = "Zichtbaar";
+
+/* Message of the alert shown when the separator is to the right of the arrow icon */
+"The separator is on the wrong side. Please drag the separator (|) to the left of the arrow icon in your status bar for Barly to work correctly." = "Het scheidingsteken staat aan de verkeerde kant. Sleep het scheidingsteken (|) naar links van het pijlpictogram in je statusbalk zodat Barly correct werkt.";
+
+/* Title of the welcome and settings window */
+"Welcome to Barly" = "Welkom bij Barly";

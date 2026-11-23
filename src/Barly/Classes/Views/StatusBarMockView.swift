@@ -81,9 +81,15 @@ struct StatusBarMockView: View {
                 GeometryReader { geometry in
                     if let anchor {
                         HStack(spacing: 4) {
-                            Text("Hidden")
+                            Text(
+                                "Hidden",
+                                comment: "Label in the status bar illustration for the icons left of the separator"
+                            )
                             Image(systemName: "arrow.up")
-                            Text("Shown")
+                            Text(
+                                "Shown",
+                                comment: "Label in the status bar illustration for the icons right of the separator"
+                            )
                         }
                         .font(.system(size: 12, weight: .bold))
                         .foregroundStyle(.primary)

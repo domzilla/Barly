@@ -1,10 +1,3 @@
-/*
-  Accessibility.strings
-  Barly
-
-  Russian
-*/
-
 /* Accessibility label for the arrow status bar item */
 "Barly" = "Barly";
 
@@ -12,13 +5,13 @@
 "Barly separator" = "Разделитель Barly";
 
 /* Accessibility value for the arrow status bar item when the status bar is collapsed */
-"Collapsed" = "Свёрнуто";
+"Collapsed" = "Свернуто";
 
 /* Accessibility hint for the separator status bar item */
-"Drag status bar icons to the left of this separator to hide them." = "Перетащите значки строки состояния влево от этого разделителя, чтобы скрыть их.";
+"Drag status bar icons to the left of this separator to hide them." = "Перетащи значки строки состояния влево от этого разделителя, чтобы скрыть их.";
 
 /* Accessibility value for the arrow status bar item when the status bar is expanded */
-"Expanded" = "Развёрнуто";
+"Expanded" = "Развернуто";
 
 /* Accessibility hint for the arrow status bar item */
 "Hides or shows the status bar items." = "Скрывает или показывает значки строки состояния.";
